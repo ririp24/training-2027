@@ -1,0 +1,19 @@
+# Local training records and review exports are not source code.
+training-2027-backup-*.json
+training-review-*.txt
+training-review-*.md
+backups/
+exports/
+*.local.json
+training-data.json
+training-local-*.json
+training-github-*.json
+.env
+.env.*
+*.token
+
+# Local tooling.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
